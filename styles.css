@@ -34,7 +34,7 @@ body {
 }
 
 .gradient-bg {
-    background: linear-gradient(325deg,rgba(115, 108, 148, 1) 0%, rgba(122, 197, 222, 1) 60%, rgba(132, 83, 237, 1) 100%);
+    background: radial-gradient(circle,rgba(54, 116, 143, 1) 0%, rgba(9, 10, 9, 1) 50%, rgba(45, 71, 51, 1) 70%, rgba(61, 108, 115, 1) 92%, rgba(0, 0, 0, 1) 100%);
     transition: all 0.3s ease;
 }
 
